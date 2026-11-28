@@ -2,10 +2,11 @@
 
 Interactive Business Intelligence dashboard built with **Streamlit + Plotly + Pandas** for the BIDM course (Assignment 3).
 
-🔗 **Live app:** `<paste your Streamlit Community Cloud URL here>`
+🔗 **Live app:** [https://bidmassignment3-rknvcqkqnysizeet96qdov.streamlit.app/](https://bidmassignment3-rknvcqkqnysizeet96qdov.streamlit.app/)
 
 ![Dashboard screenshot](images/dashboard.png)
-<!-- Save a screenshot of your running app as images/dashboard.png -->
+
+![Monthly revenue and orders trend](images/trend.png)
 
 ## Features
 
@@ -22,7 +23,7 @@ Interactive Business Intelligence dashboard built with **Streamlit + Plotly + Pa
 
 ## Data
 
-Global Electronics Retailer dataset (`<add the source link you downloaded it from>`), stored in `data/`:
+[Global Electronics Retailer dataset](https://mavenanalytics.io/data-playground/global-electronics-retailer) (Maven Analytics Data Playground), stored in `data/`:
 
 | File | Content |
 |------|---------|
